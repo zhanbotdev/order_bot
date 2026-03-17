@@ -1,9 +1,11 @@
 # order_bot.py
 import telebot
 import logging
+import os
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton, CallbackQuery
 
-TOKEN = "8317185214:AAGzQuO0-M96bdjv_L3EHuPfIA1c9sLIvdo"
+TOKEN = os.getenv("BOT_TOKEN")
+#TOKEN = "8317185214:AAGzQuO0-M96bdjv_L3EHuPfIA1c9sLIvdo"
 ADMIN_ID = 1391682657
 
 logging.basicConfig(level=logging.INFO)
